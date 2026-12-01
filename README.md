@@ -107,13 +107,14 @@ sobra nenhum, e a informação que ele carregava vira palavra.
 - Não inventa fato, nome, número, data nem citação que não esteja no seu texto.
 - Não dá nota, não mede porcentagem de IA e não afirma quem escreveu.
 - Não reescreve a frase boa só para deixar tudo uniforme.
+- Não corta a moldura em primeira pessoa que nomeia o assunto só para encurtar.
 - Não troca palavrão, opinião forte nem humor por uma versão mais profissional.
 
 ## Como ela se corrige
 
-O arquivo termina numa seção **Checagem**: 36 perguntas de passou ou falhou que a skill roda
+O arquivo termina numa seção **Checagem**: 39 perguntas de passou ou falhou que a skill roda
 contra o próprio resultado antes de te devolver o texto. Se alguma falha, ela conserta e confere
-de novo. É o que segura o exagero: seis das perguntas existem só para impedir que ela corte
+de novo. É o que segura o exagero: nove das perguntas existem só para impedir que ela corte
 demais.
 
 ## Créditos
